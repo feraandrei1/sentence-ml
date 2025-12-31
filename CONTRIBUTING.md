@@ -26,7 +26,7 @@ Thank you for your interest in contributing!
 ## Development Setup
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/feraandrei1/sentence-ml.git
 cd sentence-ml
 python -m venv venv
 source venv/bin/activate  # On Windows: venv\Scripts\activate
