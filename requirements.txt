@@ -1,0 +1,5 @@
+# Development dependencies
+pytest>=7.0.0
+
+# Optional: NER support (uncomment to enable)
+# spacy>=3.6.0

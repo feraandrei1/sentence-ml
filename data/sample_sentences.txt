@@ -1,0 +1,38 @@
+# Sample Training Data for SentenceML
+# Format: sentence|||entity1:value1,entity2:value2
+
+# Order numbers
+Order #12345 has been shipped|||order_number:12345
+Your order number 67890 is ready for pickup|||order_number:67890
+Order #ABC123 was confirmed|||order_number:ABC123
+Comanda #RO-999 a fost procesata|||order_number:RO-999
+Reference: ORD-2024-001|||order_number:ORD-2024-001
+
+# Prices
+Total: $99.99 USD|||price:99.99
+The price is 150.00 EUR|||price:150.00
+Cost: 250 RON|||price:250
+Amount due: $45.50|||price:45.50
+Suma totala: 1200 lei|||price:1200
+
+# Emails
+Contact: support@company.com|||email:support@company.com
+Send to john.doe@example.org|||email:john.doe@example.org
+Email: info@business.ro|||email:info@business.ro
+
+# Phone numbers
+Call us: +1-555-123-4567|||phone:+1-555-123-4567
+Phone: 0722-123-456|||phone:0722-123-456
+
+# Dates
+Delivery date: 2024-01-15|||date:2024-01-15
+Shipped on 15/01/2024|||date:15/01/2024
+Due: 01-Feb-2024|||date:01-Feb-2024
+
+# Tracking
+Tracking #TRK789456|||tracking:TRK789456
+Track: SHIP-001-2024|||tracking:SHIP-001-2024
+
+# Combined
+Order #55555 shipped. Total: $29.99. Tracking: ABC123|||order_number:55555,price:29.99,tracking:ABC123
+Comanda #RO123 - Suma: 500 RON - Email: client@mail.ro|||order_number:RO123,price:500,email:client@mail.ro
